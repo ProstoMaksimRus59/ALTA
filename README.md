@@ -152,7 +152,7 @@ C Osu!(https://github.com/ppy) подобным методом (pp like system i
 
 
 
-pp:360. |ну и результат|
+pp:360.9 |ну и результат|
 
 )
 
